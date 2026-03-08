@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فندق الكلاب - من نحن</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+   <div class="logo-footer">
+    <img src="images/logo.avif" alt="Logo" width="100">
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-item">الرئيسية</a>
+        <a href="services.html" class="nav-item">الخدمات</a>
+        <a href="facilities.html" class="nav-item">المرافق</a>
+        <a href="packages.html" class="nav-item">الباقات</a>
+        <a href="faq.html" class="nav-item">الأسئلة الشائعة</a>
+    </nav>
+
+    <div class="main-container">
+        <div class="title-wrapper">
+            <h1 class="page-title">قصتنا وشغفنا</h1>
+        </div>
+
+        <div class="about-section">
+            <div class="about-image-container">
+                <img src="images/about.png" alt="فريق رعاية الكلاب">
+            </div>
+
+            <div class="about-text-card">
+                <div class="card-label">من نحن</div>
+                <p>نحن فريق متخصص في رعاية الحيوانات الأليفة وأسّسنا فندق الكلاب هذا بهدف توفير بيئة آمنة ومريحة لكلبك الوفي أثناء غيابك. قصتنا بدأت من شغفنا الكبير بالكلاب وحبنا لتقديم أفضل رعاية لهم، حيث لاحظنا الحاجة إلى مكان يجمع بين الراحة والأمان والخدمات المتكاملة مثل الإقامة، الرعاية اليومية، صالة الحلاقة، والمرافق الترفيهية. منذ البداية حرصنا على تصميم تجربة متكاملة تتيح لأصحاب الحيوانات الأليفة الاطمئنان على أحبائهم، مع توفير مرافق حديثة ومساحات لعب آمنة، وخدمات بيطرية متوفرة على مدار الساعة. هدفنا هو الجمع بين الحب والرعاية والاحترافية لتقديم تجربة استثنائية لكل كلب وكل صاحب.</p>
+            </div>
+        </div>
+
+        <div class="rating-footer">
+            <div class="star-rating">
+                <input type="radio" name="stars" id="star-5" onclick="sendRating(5)"><label for="star-5">★</label>
+                <input type="radio" name="stars" id="star-4" onclick="sendRating(4)"><label for="star-4">★</label>
+                <input type="radio" name="stars" id="star-3" onclick="sendRating(3)"><label for="star-3">★</label>
+                <input type="radio" name="stars" id="star-2" onclick="sendRating(2)"><label for="star-2">★</label>
+                <input type="radio" name="stars" id="star-1" onclick="sendRating(1)"><label for="star-1">★</label>
+            </div>
+            <div class="values-label">قيمنا</div>
+        </div>
+
+        <div id="thank-you-msg" class="thank-you-container">
+            شكراً لك على تقييمك! نحن نقدر رأيك دائماً. ❤️
+        </div>
+    </div>
+
+    <script>
+        function sendRating(rating) {
+            // إظهار رسالة الشكر
+            const msg = document.getElementById('thank-you-msg');
+            msg.style.display = 'block';
+            
+            // إخفاء النجوم بعد التقييم لإعطاء إيحاء بالإرسال
+            setTimeout(() => {
+                msg.style.opacity = '1';
+            }, 10);
+        }
+    </script>
+</body>
+</div>
+</html>

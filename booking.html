@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فندق الكلاب - احجز الآن</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="logo-footer">
+    <img src="images/logo.avif" alt="Logo" width="100">
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-item">الرئيسية</a>
+        <a href="services.html" class="nav-item">الخدمات</a>
+        <a href="facilities.html" class="nav-item">المرافق</a>
+        <a href="packages.html" class="nav-item">الباقات</a>
+        <a href="faq.html" class="nav-item">الأسئلة الشائعة</a>
+    </nav>
+
+    <div class="main-container">
+        <div class="title-wrapper">
+            <h1 class="page-title">احجز إقامة ملكية لكلبك الوفي</h1>
+        </div>
+
+        <div class="booking-layout">
+            <form id="booking-form" class="booking-form">
+                <input type="text" placeholder="الاسم" required>
+                <input type="tel" placeholder="رقم الهاتف" required>
+                <input type="text" placeholder="العمر">
+                <input type="text" placeholder="الوزن">
+                <input type="text" placeholder="تاريخ الاستلام" onfocus="(this.type='date')">
+                <input type="text" placeholder="تاريخ التسليم" onfocus="(this.type='date')">
+            </form>
+
+            <div class="confirm-container">
+                <button type="submit" form="booking-form" class="confirm-btn">تأكيد الطلب</button>
+            </div>
+        </div>
+
+        <div id="success-msg" class="success-alert">
+             تم استلام طلبك بنجاح! سنتواصل معك قريباً لتأكيد الحجز. ✨🐾
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('booking-form').onsubmit = function(e) {
+            e.preventDefault();
+            const msg = document.getElementById('success-msg');
+            msg.style.display = 'block';
+            this.reset(); // مسح البيانات بعد الإرسال
+        };
+    </script>
+</body>
+</div>
+
+</html>

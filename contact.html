@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فندق الكلاب - اتصل بنا</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="logo-footer">
+    <img src="images/logo.avif" alt="Logo" width="100">
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-item">الرئيسية</a>
+        <a href="services.html" class="nav-item">الخدمات</a>
+        <a href="facilities.html" class="nav-item">المرافق</a>
+        <a href="packages.html" class="nav-item">الباقات</a>
+        <a href="faq.html" class="nav-item">الأسئلة الشائعة</a>
+    </nav>
+
+    <div class="main-container">
+        <div class="title-wrapper">
+            <h1 class="page-title">اتصل بنا... نحن هنا للإجابة على استفساراتكم</h1>
+        </div>
+
+        <div class="contact-layout">
+            <div class="contact-info-box">
+                <div class="info-item">
+                    <strong>عنواننا:</strong> حي الروضة، شارع الأمان، عمان، المملكة الاردنية الهاشمية
+                </div>
+                
+                <div class="info-item">
+                    <strong>رقم الهاتف:</strong> 9665769687+
+                </div>
+
+                <div class="info-item">
+                    <strong>البريد الإلكتروني:</strong> wafaasafar432@gmail.com
+                </div>
+
+                <textarea class="notes-area" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+                
+                <button type="button" class="send-btn" onclick="confirmMessage()">إرسال الملاحظات</button>
+            </div>
+        </div>
+
+        <div id="contact-success" class="success-alert" style="display: none; margin-top: 20px; text-align: center;">
+            تم إرسال ملاحظاتك بنجاح! شكراً لتواصلك معنا. ❤️
+        </div>
+    </div>
+
+    <script>
+        function confirmMessage() {
+            document.getElementById('contact-success').style.display = 'block';
+            document.querySelector('.notes-area').value = ''; // تفريغ النص بعد الإرسال
+        }
+    </script>
+</body>
+
+</div>
+</html>
